@@ -4,11 +4,9 @@ I'm an A-level student studying Mathematics, Further Mathematics and Computer Sc
 
 ## About Me
 
-- Interested in exploring different areas of IT and technology.
-- Particularly interested in data science, software development, cybersecurity and IT infrastructure.
-- Enjoy applying analytical thinking and programming to practical problems.
-- Exploring different technical disciplines while developing my programming and problem-solving skills.
-
+- Exploring different areas of IT, including data science, software development, cybersecurity and IT infrastructure.
+- Interested in how technology is applied across different industries.
+- Developing programming, analytical and problem-solving skills through practical projects and continued learning.
 ## Programming Languages
 
 - Visual Basic .NET (VB.NET)
