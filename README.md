@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Rafsan 👋
 
-<!--
-**rafsanahmed-dev/rafsanahmed-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an A-level student studying Mathematics, Further Mathematics and Computer Science, with a broad interest in Information Technology.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interested in exploring different areas of IT and technology.
+- Particularly interested in data science, software development, cybersecurity and IT infrastructure.
+- Enjoy applying analytical thinking and programming to practical problems.
+- Exploring different technical disciplines while developing my programming and problem-solving skills.
+
+## Programming Languages
+
+- Visual Basic .NET (VB.NET)
+- Python
+
+---
+
+*Exploring technology and building practical experience.*
